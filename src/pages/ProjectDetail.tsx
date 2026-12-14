@@ -16,6 +16,27 @@ const projectGalleries: Record<string, {
   city?: string
 }> = {
   // Moda Projects
+  "emergentes-gina": {
+    title: "Emergentes x Gina c Sofmodels",
+    category: "Moda",
+    year: "2026",
+    city: "Córdoba",
+    images: [
+      "/fotos/DSC_4048.jpg",
+      "/fotos/DSC_4056.jpg",
+      "/fotos/DSC_4046.jpg",
+      "/fotos/DSC_4073.jpg",
+      "/fotos/DSC_3982.jpg",
+      "/fotos/DSC_4020.jpg",
+      "/fotos/DSC_4025.jpg",
+      "/fotos/DSC_3996.jpg",
+      "/fotos/DSC_4068.jpg",
+      "/fotos/DSC_4043.jpg",
+      "/fotos/DSC_4027.jpg",
+      "/fotos/DSC_4085.jpg",
+      "/fotos/DSC_4101.jpg",
+    ]
+  },
   "emergentes-josefina": {
     title: "Emergentes x Josefina",
     description: "Modelo x Britch Josefina\nDiseño y confeccion x Clavería María Paz - Montes Consuelo - Toranzo Camila",
