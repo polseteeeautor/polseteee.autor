@@ -5,6 +5,11 @@ import Footer from "../components/Footer";
 
 const projects = [
   {
+    id: "emergentes-gina",
+    title: "Emergentes x Gina c Sofmodels",
+    image: "/fotos/DSC_4048.jpg"
+  },
+  {
     id: "emergentes-josefina",
     title: "Emergentes x Josefina",
     image: "/fotos/DSC_2848.jpg"
